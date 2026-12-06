@@ -4,3 +4,7 @@ data/
 *.sqlite*
 *.wav
 *.mp3
+.venv/
+__pycache__/
+*.pyc
+.env
